@@ -19,7 +19,7 @@ A naming convention for layered colour fonts that adds an index to each PostScri
 
 ### [RR Scripts](https://github.com/ruzvaliakhmetov/RRscripts)
 
-A collection of small scripts and experiments, mostly around type design and Glyphs workflows.
+A collection of small scripts and experiments around Glyphs workflows.
 
 
 ### [RR Osqon](https://github.com/ruzvaliakhmetov/rr_osqon)
