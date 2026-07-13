@@ -9,7 +9,7 @@ Most of my projects here are connected to type design, Glyphs 3 workflows, font 
 
 ### [Local Proof](https://ruzvaliakhmetov.github.io/locl-checker/)
 
-A browser-based tool for inspecting OpenType locl substitutions and comparing localised forms without installing the font or switching keyboard layouts. Fonts never leave the browser.
+A browser-based tool for inspecting OpenType `locl` substitutions and comparing localised forms without installing the font or switching keyboard layouts. Fonts never leave the browser.
 
 ### [Polyract Visual](https://ruzvaliakhmetov.github.io/polyract-visual/)
 
