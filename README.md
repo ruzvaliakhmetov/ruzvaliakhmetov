@@ -7,9 +7,9 @@ Most of my projects here are connected to type design, Glyphs 3 workflows, font 
 
 ## Selected projects
 
-### [Local Proof](https://ruzvaliakhmetov.github.io/locl-checker/)
+### [17planes](https://17planes.space/)
 
-A browser-based tool for inspecting OpenType `locl` substitutions and comparing localised forms without installing the font or switching keyboard layouts. Fonts never leave the browser.
+An interactive Unicode explorer for navigating all 17 Unicode planes as a visual map. Browse character blocks, inspect individual code points and explore Unicode on desktop or mobile.
 
 ### [Polyract Visual](https://ruzvaliakhmetov.github.io/polyract-visual/)
 
