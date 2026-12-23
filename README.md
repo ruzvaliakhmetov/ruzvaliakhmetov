@@ -11,6 +11,10 @@ Most of my projects here are connected to type design, Glyphs 3 workflows, font 
 
 An interactive Unicode explorer for navigating all 17 Unicode planes as a visual map. Browse character blocks, inspect individual code points and explore Unicode on desktop or mobile.
 
+### [Inception Type Tester](https://ruzvaliakhmetov.github.io/inception-demo/)
+
+A reworked demo from [harfbuzz-wasm-examples](https://github.com/harfbuzz/harfbuzz-wasm-examples). The rendering and the text field sit exactly on top of each other, so the WebAssembly-shaped pixel font feels like an ordinary web font you type into.
+
 ### [Polyract Visual](https://ruzvaliakhmetov.github.io/polyract-visual/)
 
 A visual design-space planner for mapping font masters and axes as an interactive multidimensional hypercube. Desktop only.
